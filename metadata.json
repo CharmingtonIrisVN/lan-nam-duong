@@ -1,0 +1,6 @@
+{
+  "name": "Lặn Nam Dương – Dịch vụ Lặn Công Nghiệp & Trục Vớt Tàu Thuyền",
+  "description": "Công ty TNHH Dịch vụ Thương mại Lặn Nam Dương (Nam Duong Diving Services) – Lặn công nghiệp, khảo sát và thi công công trình dưới nước, sửa chữa tàu biển, trục vớt, cảng biển và ngoài khơi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
